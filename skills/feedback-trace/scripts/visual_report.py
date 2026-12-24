@@ -35,10 +35,17 @@ def render(data, cfg):
     stats.append(("分析题目",len(qs)))
     for k,q in qs.items():
         if "mean" in q:
-            stats.append((esc(k)+"均分",round(q["mean"],3)))
-    parts = [f'<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{title}</title><style>{STYLE}</style><main><header><small>FEEDBACKTRACE　 /　 V0.3</small><h1>{title}</h1><p>按答卷统计，同一 ID 可以多次作答。下列差异仅描述本批记录。</p><div class="stats">']
+            stats.append(("评分均值" if "、" in k else esc(k)+"均分",round(q["mean"],3)))
+    parts = [f'<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{title}</title><style>{STYLE}</style><main><header><small>FEEDBACKTRACE　 /　 V0.4</small><h1>{title}</h1><p>按答卷统计，同一 ID 可以多次作答。下列差异仅描述本批记录。</p><div class="stats">']
     parts += [f'<span>{k}<strong>{v:,}</strong></span>' for k,v in stats]
     parts.append('</div></header>')
+    if "method" in data:
+        parts.append('<p>'+esc(data["method"])+'</p>')
+    if data.get("insights"):
+        parts.append('<h2>AI 分析结论</h2><article>')
+        for entry in data["insights"]:
+            parts.append('<h3>'+esc(entry["title"])+'</h3><p>'+esc(entry["text"])+'</p><div class="note">'+esc(entry["evidence"])+'</div>')
+        parts.append('</article>')
     for label,groups in data["groups"].items():
         if not groups:
             continue
