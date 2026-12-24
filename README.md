@@ -1,8 +1,12 @@
-# FeedbackTrace v0.2 · 问卷分析助手
+# FeedbackTrace v0.3 · 问卷分析助手
 
 [选择题配置](demo/config.json) · [开放题示例](demo/report.md) · [技能说明](skills/feedback-trace/SKILL.md)
 
 将 skills/feedback-trace 整个目录复制到项目 .agents/skills/ 内。新会话中可说「用 $feedback-trace 分析 demo/choices.csv，按照 demo/config.json 检查跳题和分场次差评率」。
+
+## 离线图表
+
+选择题命令自动生成 report.html、report.md 和 summary.json。用浏览器打开 HTML 可筛选题目、打印全部或另存为 PDF。配置可添加 title（报告名）和 focus（优先展示的字段别名数组）。报告仅使用汇总数据。交叉分析按配置生成，自动比较最高与最低组，避免把描述性差异解释为因果。对外交付前检查选项是否包含隐私信息。开放题继续使用独立的证据核验流程。
 
 ## 选择题快速试用
 

@@ -1,4 +1,4 @@
-"""FeedbackTrace v0.2. Explicit column allowlist; no raw rows in reports."""
+"""FeedbackTrace v0.3. Explicit column allowlist; no raw rows in reports."""
 import argparse
 import csv
 import json
@@ -104,9 +104,11 @@ if __name__ == "__main__":
     for arg in ["source","config","output"]:
         p.add_argument(arg,type=Path)
     a=p.parse_args()
-    data=analyze(a.source,json.loads(a.config.read_text(encoding="utf-8-sig")))
+    from visual_report import render
+    cfg=json.loads(a.config.read_text(encoding='utf-8-sig'))
+    data=analyze(a.source,cfg)
     a.output.mkdir(parents=True,exist_ok=True)
-    for name,content in [("summary.json",json.dumps(data,ensure_ascii=False,indent=2)),("report.md",md(data))]:
+    for name,content in [("summary.json",json.dumps(data,ensure_ascii=False,indent=2)),("report.md",md(data)),("report.html",render(data,cfg))]:
         dest=a.output/name
         if dest.resolve() in (a.source.resolve(),a.config.resolve()):
             raise ValueError("输出与输入冲突")
