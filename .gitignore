@@ -3,3 +3,16 @@ __pycache__/
 runs/
 .env*
 private/
+
+# Local survey exports and generated results
+*.xlsx
+*.xls
+*.csv
+*.tsv
+summary.json
+ranking.json
+notes.json
+fields.md
+report.html
+report.md
+实测*/
