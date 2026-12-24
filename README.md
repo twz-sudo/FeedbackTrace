@@ -1,4 +1,20 @@
-# FeedbackTrace · 开放题反馈分析助手
+# FeedbackTrace v0.2 · 问卷分析助手
+
+[选择题配置](demo/config.json) · [开放题示例](demo/report.md) · [技能说明](skills/feedback-trace/SKILL.md)
+
+将 skills/feedback-trace 整个目录复制到项目 .agents/skills/ 内。新会话中可说「用 $feedback-trace 分析 demo/choices.csv，按照 demo/config.json 检查跳题和分场次差评率」。
+
+## 选择题快速试用
+
+    python skills/feedback-trace/scripts/choices.py demo/choices.csv demo/config.json runs/example
+    python -m unittest -v
+
+读取 UTF-8 CSV 或首张工作表为单行表头的 XLSX。Excel 需先运行 python -m pip install openpyxl。输出目录下同名 report.md、summary.json 会更新。示例有 4 条记录、3 个 ID、1 条应答未答。早场差评 2/2，晚场 1/2。重复勾选只计一次。
+
+字段映射、跳题、交叉分析和量表赋值由配置控制。除指定的量表及识别到的多选外，其余列按单选处理。不要将自由文本、个人信息列当作选项。默认跳过标记为 (跳过) 和 （跳过），可用 skip 数组替换。使用纯值导出表，公式只读已有缓存。
+
+## 开放题与语义评测
+
 
 [查看模拟报告](demo/report.md) · [原始回答](demo/feedback.csv) · [逐条编码](demo/codes.json) · [Skill](skills/feedback-trace/SKILL.md)
 

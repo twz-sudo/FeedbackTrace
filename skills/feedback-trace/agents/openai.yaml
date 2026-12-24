@@ -1,4 +1,4 @@
 interface:
   display_name: "FeedbackTrace"
-  short_description: "从开放题回答提炼主题，逐条核验引文并标出待复核记录"
-  default_prompt: "请用 $feedback-trace 分析我的反馈 CSV，保留原文证据和待复核项。"
+  short_description: "分析选择题、量表与开放题，核对跳题逻辑和原文证据"
+  default_prompt: "请用 $feedback-trace 分析问卷并注明各题的统计分母和需复核的记录。"
