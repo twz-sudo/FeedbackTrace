@@ -1,0 +1,59 @@
+[
+  {
+    "id": "01",
+    "tags": [
+      {
+        "topic": "遮阴不足",
+        "quote": "中午等车没有树荫"
+      },
+      {
+        "topic": "座位不足",
+        "quote": "坐的地方也少"
+      }
+    ],
+    "review": false
+  },
+  {
+    "id": "02",
+    "tags": [
+      {
+        "topic": "遮阴不足",
+        "quote": "没有遮阳棚"
+      }
+    ],
+    "review": false
+  },
+  {
+    "id": "03",
+    "tags": [
+      {
+        "topic": "遮阴充足",
+        "quote": "傍晚树荫够用"
+      },
+      {
+        "topic": "座位不足",
+        "quote": "没有座位"
+      }
+    ],
+    "review": false
+  },
+  {
+    "id": "04",
+    "tags": [],
+    "review": true
+  },
+  {
+    "id": "06",
+    "tags": [
+      {
+        "topic": "座位充足",
+        "quote": "座位够用"
+      },
+      {
+        "topic": "遮阴不足",
+        "quote": "中午还是很晒"
+      }
+    ],
+    "review": false
+  }
+]
