@@ -2,7 +2,13 @@
 
 从一份问卷生成可核对的分析报告。选择题能查到分子和分母，开放题能追溯到原话。
 
-**v0.4**　·　[看示例报告](docs/results.md)　·　[产品案例](docs/case.md)　·　[安装 Skill](#在-codex-中使用)　·　[评测方法](docs/guide.md)
+**V0.4**　·　[产品需求文档 PDF](docs/FeedbackTrace-PRD-V0.4.0.pdf)　·　[PRD 在线阅读](docs/FeedbackTrace-PRD-V0.4.0.md)　·　[产品案例](docs/case.md)　·　[安装 Skill](#在-codex-中使用)
+
+## 产品演示
+
+[查看模拟报告](docs/results.md)　·　[评测方法](docs/guide.md)
+
+用 240 条模拟预约反馈复现一次产品决策。报告支持按题筛选、比较分组和打印。PRD 第 7–8 页展示业务与系统流程，第 16 页展示评测用例的维护流程。文档区分了已实现功能和待验证目标。
 
 ![自习室预约体验示例，240 条模拟记录，含两条附统计证据的解读](docs/overview.png)
 
