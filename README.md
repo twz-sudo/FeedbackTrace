@@ -2,7 +2,7 @@
 
 从一份问卷生成可核对的分析报告。选择题能查到分子和分母，开放题能追溯到原话。
 
-**V0.4**　·　[产品需求文档 PDF](docs/FeedbackTrace-PRD-V0.4.0.pdf)　·　[PRD 在线阅读](docs/FeedbackTrace-PRD-V0.4.0.md)　·　[产品案例](docs/case.md)　·　[安装 Skill](#在-codex-中使用)
+**V0.4**　·　[在线交互演示](https://twz-sudo.github.io/FeedbackTrace/)　·　[产品需求文档 PDF](docs/FeedbackTrace-PRD-V0.4.0.pdf)　·　[PRD 在线阅读](docs/FeedbackTrace-PRD-V0.4.0.md)　·　[产品案例](docs/case.md)　·　[安装 Skill](#在-codex-中使用)
 
 ## 产品演示
 
